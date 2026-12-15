@@ -19,7 +19,17 @@
   "cep": "71571-404",
   "lat": "-15.77450",
   "lng": "-47.77700",
-  "bairros": ["Paranoá", "Paranoá Parque", "Itapoã", "Itapoã Parque", "Del Lago", "Fazendinha", "Condomínio Entre Lagos", "Condomínio Novo Horizonte", "Condomínio La Font"],
+  "bairros": [
+    "Paranoá",
+    "Paranoá Parque",
+    "Itapoã",
+    "Itapoã Parque",
+    "Del Lago",
+    "Fazendinha",
+    "Condomínio Entre Lagos",
+    "Condomínio Novo Horizonte",
+    "Condomínio La Font"
+  ],
   "faq": [
     {
       "p": "Quais turmas a escola tem?",
@@ -44,6 +54,10 @@
     {
       "p": "Tem atividade extra?",
       "r": "Na educação infantil, introdução ao inglês e à informática, balé e capoeira. No reforço e no contraturno, balé e capoeira."
+    },
+    {
+      "p": "Como é feita a matrícula?",
+      "r": "Presencialmente, na secretaria da escola, com os documentos da criança e do responsável. Antes, você pode tirar dúvidas e marcar uma visita pelo WhatsApp."
     },
     {
       "p": "Como faço para conhecer a escola?",
