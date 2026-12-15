@@ -1,0 +1,53 @@
+{
+  "dominio": "https://castelinho.test",
+  "nome": "Escola Castelinho da Criança",
+  "razao_social": "Cantinho do Sucesso Educação Infantil Ltda",
+  "cnpj": "13.166.256/0001-15",
+  "fundacao": "2011-01-25",
+  "whatsapp": "5561999710675",
+  "whatsapp_texto": "(61) 99971-0675",
+  "fixo": "+556133696680",
+  "fixo_texto": "(61) 3369-6680",
+  "email": "escolacastelinhodacrianca@gmail.com",
+  "instagram": "https://www.instagram.com/castelinhodacriancaa/",
+  "facebook": "https://www.facebook.com/profile.php?id=100063696559764",
+  "avaliacoes_google": "https://share.google/bXrcFCnR0u5TLq8eB",
+  "endereco": "Quadra 14, Conjunto D, Lotes 25/26",
+  "bairro": "Paranoá",
+  "cidade": "Brasília",
+  "uf": "DF",
+  "cep": "71571-404",
+  "lat": "-15.77450",
+  "lng": "-47.77700",
+  "bairros": ["Paranoá", "Paranoá Parque", "Itapoã", "Itapoã Parque", "Del Lago", "Fazendinha", "Condomínio Entre Lagos", "Condomínio Novo Horizonte", "Condomínio La Font"],
+  "faq": [
+    {
+      "p": "Quais turmas a escola tem?",
+      "r": "Na educação infantil, Maternal I (2 anos), Maternal II (3 anos), Jardim I ou 1º período (4 anos) e Jardim II ou 2º período (5 anos). Para quem já está no ensino fundamental, reforço escolar do 1º ao 5º ano e contraturno com almoço para crianças de 4 a 10 anos."
+    },
+    {
+      "p": "Quais são os horários?",
+      "r": "Creche e pré-escola: matutino das 8h às 12h, vespertino das 13h30 às 17h30 e integral das 7h às 18h. Reforço: manhã das 9h às 12h ou tarde das 14h às 17h. A escola abre de segunda a sexta."
+    },
+    {
+      "p": "Como funciona o integral?",
+      "r": "A criança fica das 7h às 18h. Num turno ela tem aula com a turma dela e no outro tem recreação, com almoço na escola."
+    },
+    {
+      "p": "A escola é particular?",
+      "r": "Sim. É uma escola particular de educação infantil, no Paranoá desde 2011."
+    },
+    {
+      "p": "Vocês recebem crianças de fora do Paranoá?",
+      "r": "Sim. Muitas famílias vêm do Paranoá Parque, do Itapoã, do Itapoã Parque, do Del Lago, da Fazendinha e dos condomínios Entre Lagos, Novo Horizonte e La Font."
+    },
+    {
+      "p": "Tem atividade extra?",
+      "r": "Na educação infantil, introdução ao inglês e à informática, balé e capoeira. No reforço e no contraturno, balé e capoeira."
+    },
+    {
+      "p": "Como faço para conhecer a escola?",
+      "r": "Chame no WhatsApp (61) 99971-0675 ou ligue para (61) 3369-6680 e combine um horário de visita."
+    }
+  ]
+}

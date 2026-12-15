@@ -1,0 +1,87 @@
+titulo: Contato e endereço · Castelinho da Criança, Quadra 14 do Paranoá-DF
+descricao: Endereço, telefones e mapa da Escola Castelinho da Criança, na Quadra 14 do Paranoá-DF. WhatsApp (61) 99971-0675, fixo (61) 3369-6680, de segunda a sexta, das 7h às 18h.
+caminho: contato.html
+---
+<section class="folha folha-contato">
+<div class="folha-texto">
+<nav class="trilha" aria-label="Você está em"><a href="index.html">Início</a><span aria-hidden="true">/</span><span aria-current="page">Contato</span></nav>
+<h1>Contato<span>Quadra 14 do Paranoá</span></h1>
+<p class="folha-lead">O jeito mais rápido de falar com a secretaria é o WhatsApp. Se preferir, ligue ou passe aqui de segunda a sexta, das 7h às 18h.</p>
+</div>
+<dl class="ficha-contato">
+<div><dt>WhatsApp</dt><dd><a href="{{wa:Olá! Vim pelo site e tenho uma dúvida.}}" target="_blank" rel="noopener">{{whatsapp_texto}}</a></dd></div>
+<div><dt>Telefone fixo</dt><dd><a href="tel:{{fixo}}">{{fixo_texto}}</a></dd></div>
+<div><dt>E-mail</dt><dd><a href="mailto:{{email}}">{{email}}</a></dd></div>
+<div><dt>Funcionamento</dt><dd>Segunda a sexta, 7h às 18h<br>Sábado e domingo fechado</dd></div>
+<div><dt>Redes</dt><dd><a href="{{instagram}}" target="_blank" rel="noopener">Instagram</a> · <a href="{{facebook}}" target="_blank" rel="noopener">Facebook</a></dd></div>
+</dl>
+</section>
+
+<div class="ameias ameias-papel" aria-hidden="true"></div>
+
+<section class="mensagem" aria-labelledby="mensagem-titulo">
+<div class="mensagem-texto" data-revelar>
+<p class="sobretitulo">Mensagem pronta</p>
+<h2 id="mensagem-titulo">Monte a mensagem e envie pelo WhatsApp</h2>
+<p>Preencha o que quiser. O WhatsApp abre com o texto escrito e nada sai daqui antes de você tocar em enviar lá.</p>
+</div>
+<form class="formulario" data-formulario novalidate>
+<div class="campo">
+<label for="f-nome">Seu nome <span class="exigido">obrigatório</span></label>
+<input id="f-nome" name="nome" type="text" autocomplete="name" required aria-describedby="f-nome-erro">
+<p class="campo-erro" id="f-nome-erro" hidden>Escreva o seu nome.</p>
+</div>
+<div class="campo">
+<label for="f-crianca">Nome da criança</label>
+<input id="f-crianca" name="crianca" type="text" autocomplete="off">
+</div>
+<fieldset class="campo campo-turmas" aria-describedby="f-turma-erro">
+<legend>Turma de interesse <span class="exigido">obrigatório</span></legend>
+<div class="opcoes">
+<label><input type="radio" name="turma" value="Maternal I (2 anos)" required><span>Maternal I</span></label>
+<label><input type="radio" name="turma" value="Maternal II (3 anos)"><span>Maternal II</span></label>
+<label><input type="radio" name="turma" value="Jardim I (4 anos)"><span>Jardim I</span></label>
+<label><input type="radio" name="turma" value="Jardim II (5 anos)"><span>Jardim II</span></label>
+<label><input type="radio" name="turma" value="Reforço Escolar (1º ao 5º ano)"><span>Reforço</span></label>
+<label><input type="radio" name="turma" value="Contraturno (4 a 10 anos)"><span>Contraturno</span></label>
+</div>
+<p class="campo-erro" id="f-turma-erro" hidden>Escolha uma turma.</p>
+</fieldset>
+<div class="campo">
+<label for="f-duvida">Sua dúvida</label>
+<textarea id="f-duvida" name="duvida" rows="3"></textarea>
+</div>
+<div class="previa">
+<p class="previa-rotulo">Como a mensagem vai chegar</p>
+<p class="previa-texto" data-previa aria-live="polite"></p>
+</div>
+<button class="botao botao-amarelo" type="submit" data-magnetico>Abrir no WhatsApp</button>
+<noscript><p class="aviso">Sem JavaScript a mensagem não é montada. Fale direto pelo <a href="{{wa:Olá! Vim pelo site e tenho uma dúvida.}}">WhatsApp {{whatsapp_texto}}</a>.</p></noscript>
+</form>
+</section>
+
+<section class="como-chegar" aria-labelledby="chegar-titulo">
+<div class="chegar-texto" data-revelar>
+<p class="sobretitulo">Como chegar</p>
+<h2 id="chegar-titulo">{{endereco}}</h2>
+<p>{{bairro}}, {{cidade}}-{{uf}} · CEP {{cep}}</p>
+<p class="chegar-dica">Procure o prédio azul com ameias de castelo e portões listrados de azul, vermelho e amarelo.</p>
+<div class="chegar-acoes">
+<a class="botao botao-azul" href="https://www.google.com/maps/dir/?api=1&amp;destination={{lat}}%2C{{lng}}" target="_blank" rel="noopener">Rota no Google Maps</a>
+<a class="botao botao-linha-azul" href="https://waze.com/ul?ll={{lat}}%2C{{lng}}&amp;navigate=yes" target="_blank" rel="noopener">Ir com Waze</a>
+<button class="botao botao-linha-azul" type="button" data-copiar="{{endereco}} - {{bairro}}, {{cidade}}-{{uf}}, CEP {{cep}}">Copiar endereço</button>
+</div>
+<p class="aviso-copia" data-copiar-aviso role="status"></p>
+</div>
+<div class="mapa" data-mapa="https://maps.google.com/maps?q={{lat}},{{lng}}&amp;z=18&amp;hl=pt-BR&amp;output=embed">
+<p>O mapa é do Google e só carrega se você pedir.</p>
+<button class="botao botao-azul" type="button" data-mapa-botao>Mostrar mapa</button>
+</div>
+</section>
+
+<section class="bairros" aria-labelledby="bairros-titulo">
+<div data-revelar>
+<h2 id="bairros-titulo">Famílias que vêm de</h2>
+<ul class="bairros-lista">{{bairros}}</ul>
+</div>
+</section>
